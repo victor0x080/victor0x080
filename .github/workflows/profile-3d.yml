@@ -3,7 +3,7 @@ name: GitHub-Profile-3D-Contrib
 on:
   schedule:
     # Run every day at 18:00 UTC (adjust to your preference)
-    - cron: '0 18 * * *'
+    - cron: '0 0 1 * *'
   workflow_dispatch:
 
 jobs:
